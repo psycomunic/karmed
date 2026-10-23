@@ -455,6 +455,19 @@ strong{font-weight:700}
 .close .trust{display:grid;gap:8px;margin-top:var(--s-1)}
 .close .trust span{display:grid;grid-template-columns:16px 1fr;gap:9px;align-items:start;font-size:.78rem;color:var(--w-60);font-weight:400;line-height:1.5}
 .close .trust span::before{content:"✓";color:var(--gold-lite);font-size:.78rem;font-weight:800;line-height:1.55}
+/* segunda oferta: menor e sem botao dourado, para nao competir com o pacote */
+.close .alt2{margin-top:var(--s-3);padding-top:var(--s-3);border-top:1px solid var(--glass-line);display:grid;gap:4px}
+.close .alt2-cap{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--w-60)}
+.close .alt2-desc{font-size:.76rem;line-height:1.5;color:var(--w-40);font-weight:300;margin:0}
+.close .alt2-preco{display:flex;align-items:baseline;gap:7px;margin-top:4px}
+.close .alt2-preco b{font-size:1.5rem;font-weight:800;letter-spacing:-.025em;color:var(--white);display:flex;align-items:flex-start;gap:2px}
+.close .alt2-preco b small{font-size:.72rem;font-weight:700;margin-top:4px}
+.close .alt2-preco b em{font-style:normal;font-size:.78rem;font-weight:700;margin-top:3px}
+.close .alt2-preco span{font-size:.76rem;color:var(--w-60);font-weight:400}
+.close .alt2-avista{font-size:.74rem;color:var(--w-40);font-weight:300}
+.close .alt2-btn{width:100%;margin-top:10px;padding:13px 20px;font-size:.82rem;letter-spacing:.04em;background:transparent;border:1px solid rgba(212,175,55,.5);color:var(--gold-lite)}
+.close .alt2-btn:hover{background:rgba(212,175,55,.14);border-color:var(--gold-lite);transform:translateY(-2px)}
+.close .alt2-btn svg{width:16px;height:16px}
 .close .alt{font-size:.8rem;color:var(--w-60);font-weight:300;padding-top:var(--s-2);border-top:1px solid var(--glass-line);line-height:1.55}
 .close .alt b{color:var(--white);font-weight:700}
 .close .alt a{color:var(--gold-lite);text-decoration:underline;text-underline-offset:3px}
@@ -876,11 +889,18 @@ footer .brand img{width:32px;height:32px}
           <div class="price"><span class="vezes">12x de</span><small>R$</small>134<em>,14</em></div>
           <div class="avista">ou à vista por <b>R$ 1.297,00</b></div>
         </div>
-        <div class="plano">KARMED COMPLETO · curso + app com IA por 12 meses, em uma única entrada.</div>
+        <div class="plano"><b>KARMED COMPLETO</b> · Curso Avançado de Emergências Médicas + 12 meses de acesso ao App KARMED com inteligência artificial.</div>
         <a href="https://pay.kiwify.com.br/bjKpoiT" class="btn btn-gold">Garantir minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <div class="trust">
           <span>Garantia incondicional de 7 dias: se não for para você, devolvemos tudo</span>
           <span>Acesso vitalício ao curso e atualizações sem custo adicional</span>
+        </div>
+        <div class="alt2">
+          <div class="alt2-cap">Prefere adquirir apenas o curso?</div>
+          <p class="alt2-desc">Curso Avançado de Emergências Médicas para Dentistas, sem a anuidade do aplicativo.</p>
+          <div class="alt2-preco"><b><small>R$</small>897<em>,00</em></b><span>à vista</span></div>
+          <div class="alt2-avista">ou em até 12x no cartão</div>
+          <a href="https://wa.me/5521972109070?text=Ol%C3%A1%21%20Quero%20comprar%20apenas%20o%20Curso%20Avan%C3%A7ado%20de%20Emerg%C3%AAncias%20M%C3%A9dicas%20%28R%24%20897%2C00%29." class="btn alt2-btn" target="_blank" rel="noopener">Quero apenas o curso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
