@@ -1,7 +1,7 @@
-MOCKUPS — coloque os PNGs aqui com exatamente estes nomes (fundo transparente).
-Enquanto o arquivo não existir, a página mostra um espaço tracejado no lugar.
+MOCKUPS da página, em WebP com fundo transparente.
+Os PNGs originais ficam em source/mockups/. Ao trocar um mockup, gere de novo as duas larguras.
 
-app-celular.png          ENTREGUE — composição de dois celulares            1500 x 1513 px
-plataforma-notebook.png  ENTREGUE — painel KarMed no navegador             1800 x 1264 px
-certificado.png          ENTREGUE — certificado com selo                  1296 x 1062 px
-ebook-capa.png           ENTREGUE — livro + celular com a capa             934 x 1000 px
+app-celular.webp           1080 px   app-celular-720.webp           720 px
+plataforma-notebook.webp   1280 px   plataforma-notebook-760.webp   760 px
+certificado.webp           1080 px   certificado-720.webp           720 px
+ebook-capa.webp             480 px
